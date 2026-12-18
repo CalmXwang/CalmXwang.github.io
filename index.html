@@ -1,332 +1,146 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Haozheng Wang | Portfolio</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-      background: #f7f7f7;
-      color: #222;
-      line-height: 1.7;
-    }
-
-    a {
-      color: #1a5fb4;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .page {
-      max-width: 980px;
-      margin: 0 auto;
-      padding: 32px 22px 60px;
-    }
-
-    nav {
-      display: flex;
-      justify-content: flex-end;
-      gap: 22px;
-      padding: 12px 0 36px;
-      font-size: 15px;
-    }
-
-    nav a {
-      color: #333;
-    }
-
-    .hero {
-      display: grid;
-      grid-template-columns: 180px 1fr;
-      gap: 34px;
-      align-items: center;
-      padding: 32px 0 52px;
-      border-bottom: 1px solid #ddd;
-    }
-
-    .avatar {
-      width: 170px;
-      height: 170px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, #dbeafe, #e5e7eb);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 48px;
-      font-weight: 700;
-      color: #1e3a8a;
-      border: 1px solid #ddd;
-    }
-
-    h1 {
-      font-size: 42px;
-      margin-bottom: 8px;
-      color: #111;
-    }
-
-    .subtitle {
-      font-size: 19px;
-      color: #555;
-      margin-bottom: 18px;
-    }
-
-    .intro {
-      max-width: 720px;
-      color: #333;
-      margin-bottom: 18px;
-    }
-
-    .links {
-      display: flex;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
-
-    .links a {
-      padding: 7px 12px;
-      border: 1px solid #cfcfcf;
-      border-radius: 6px;
-      background: white;
-      color: #1f2937;
-      font-size: 14px;
-    }
-
-    section {
-      padding: 42px 0;
-      border-bottom: 1px solid #e1e1e1;
-    }
-
-    h2 {
-      font-size: 26px;
-      margin-bottom: 18px;
-      color: #111;
-    }
-
-    .entry {
-      margin-bottom: 24px;
-    }
-
-    .entry h3 {
-      font-size: 20px;
-      margin-bottom: 6px;
-      color: #111;
-    }
-
-    .meta {
-      color: #666;
-      font-size: 15px;
-      margin-bottom: 8px;
-    }
-
-    ul {
-      padding-left: 22px;
-    }
-
-    li {
-      margin-bottom: 6px;
-    }
-
-    .project-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 18px;
-    }
-
-    .project {
-      background: white;
-      border: 1px solid #ddd;
-      border-radius: 10px;
-      padding: 20px;
-    }
-
-    .project h3 {
-      margin-bottom: 6px;
-    }
-
-    .tech {
-      margin-top: 10px;
-      font-size: 14px;
-      color: #666;
-    }
-
-    .skills {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 18px;
-    }
-
-    .skill-box {
-      background: white;
-      border: 1px solid #ddd;
-      border-radius: 10px;
-      padding: 18px;
-    }
-
-    .skill-box h3 {
-      margin-bottom: 8px;
-      font-size: 18px;
-    }
-
-    footer {
-      padding-top: 28px;
-      color: #777;
-      font-size: 14px;
-      text-align: center;
-    }
-
-    @media (max-width: 720px) {
-      nav {
-        justify-content: center;
-        flex-wrap: wrap;
-      }
-
-      .hero {
-        grid-template-columns: 1fr;
-        text-align: center;
-      }
-
-      .avatar {
-        margin: 0 auto;
-      }
-
-      .links {
-        justify-content: center;
-      }
-
-      h1 {
-        font-size: 34px;
-      }
-
-      .skills {
-        grid-template-columns: 1fr;
-      }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wade Wang — Machine Learning &amp; Software Engineering</title>
+<meta name="description" content="Haozheng (Wade) Wang, an MEng student at the University of Ottawa. Projects in applied AI, deep learning, computer vision, data engineering and security.">
+<meta name="theme-color" content="#f9fafc">
+<link rel="canonical" href="https://calmxwang.github.io/">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preload" as="font" href="assets/manrope.woff2" crossorigin>
+<link rel="preload" as="font" href="assets/source-serif-4.woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
 </head>
-<body>
-  <div class="page">
-    <nav>
-      <a href="#about">About</a>
-      <a href="#education">Education</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
-
-    <header class="hero" id="about">
-      <div class="avatar">HW</div>
-      <div>
-        <h1>Haozheng (Wade) Wang</h1>
-        <p class="subtitle">MEng ECE Student | Software Engineering | AI | Cybersecurity</p>
-        <p class="intro">
-          I am a Master’s student in Electrical and Computer Engineering at the University of Ottawa.
-          My interests include software engineering, machine learning, cybersecurity, and data-driven systems.
-          I enjoy building practical projects that connect technical ideas with real-world use cases.
-        </p>
-        <div class="links">
-          <a href="https://github.com/CalmXwang" target="_blank">GitHub</a>
-          <a href="https://www.linkedin.com/in/wade-wang-/" target="_blank">LinkedIn</a>
-          <a href="mailto:hwang137@uottawa.ca">Email</a>
-        </div>
-      </div>
-    </header>
-
-    <section id="education">
-      <h2>Education</h2>
-      <div class="entry">
-        <h3>University of Ottawa</h3>
-        <p class="meta">Master of Engineering, Electrical and Computer Engineering</p>
-        <p>Focused on software engineering, AI, machine learning, cybersecurity, and data systems.</p>
-      </div>
-      <div class="entry">
-        <h3>Kwantlen Polytechnic University</h3>
-        <p class="meta">Bachelor of Information Technology</p>
-        <p>Studied programming, databases, networking, system design, and software development.</p>
-      </div>
-    </section>
-
-    <section id="projects">
-      <h2>Selected Projects</h2>
-      <div class="project-grid">
-        <div class="project">
-          <h3>Cybersecurity Threat Mapping System</h3>
-          <p>
-            Built a Python-based pipeline to map CVEs to MITRE ATT&CK techniques using NLP and
-            ranking methods such as BM25. The project focuses on processing real-world vulnerability
-            data and supporting threat analysis.
-          </p>
-          <p class="tech">Python · NLP · BM25 · Cybersecurity · MITRE ATT&CK</p>
-          <p><a href="https://github.com/CalmXwang/cybersecurity-threat-mapping" target="_blank">View Project</a></p>
-        </div>
-
-        <div class="project">
-          <h3>YOLO Object Detection</h3>
-          <p>
-            Developed a computer vision project for safety helmet / hardhat detection using YOLO.
-            The project includes model training, testing scripts, dataset configuration, and sample video input.
-          </p>
-          <p class="tech">Python · YOLO · Computer Vision · OpenCV · PyTorch</p>
-          <p><a href="https://github.com/CalmXwang/Yolo-object-detection" target="_blank">View Project</a></p>
-        </div>
-
-        <div class="project">
-          <h3>Restaurant Rating System</h3>
-          <p>
-            Designed and developed a restaurant rating system focused on simple user interaction,
-            rating features, and structured system design.
-          </p>
-          <p class="tech">Software Design · Web Application · Database</p>
-          <p><a href="https://github.com/CalmXwang" target="_blank">View GitHub</a></p>
-        </div>
-      </div>
-    </section>
-
-    <section id="skills">
-      <h2>Technical Skills</h2>
-      <div class="skills">
-        <div class="skill-box">
-          <h3>Programming</h3>
-          <p>Python, Java, C++, SQL</p>
-        </div>
-        <div class="skill-box">
-          <h3>Tools</h3>
-          <p>Git, GitHub, Linux, VS Code, Google Colab</p>
-        </div>
-        <div class="skill-box">
-          <h3>AI & Data</h3>
-          <p>Machine Learning, Deep Learning, NLP, Data Processing</p>
-        </div>
-        <div class="skill-box">
-          <h3>Cybersecurity</h3>
-          <p>CVE Analysis, MITRE ATT&CK Mapping, Threat Detection</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>Email: <a href="mailto:hwang137@uottawa.ca">hwang137@uottawa.ca</a></p>
-      <p>GitHub: <a href="https://github.com/CalmXwang" target="_blank">github.com/CalmXwang</a></p>
-      <p>LinkedIn: <a href="https://www.linkedin.com/in/wade-wang-/" target="_blank">linkedin.com/in/wade-wang-/</a></p>
-    </section>
-
-    <footer>
-      © 2026 Haozheng (Wade) Wang
-    </footer>
-  </div>
-</body>
-</html>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Main"><a class="brand" href="#top"><img alt="" width="36" height="36" src="assets/mark.svg">Haozheng Wang</a>
+<div class="menu"><a href="#projects">Work</a><a href="#background">Background</a><a href="https://github.com/CalmXwang">GitHub <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div><a class="outline" href="#contact">Contact <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav></header>
+<main id="main">
+<section class="hero wrap" id="about">
+<div class="bio">
+<p class="kicker"><span class="dot"></span> Ottawa, Canada</p>
+<h1>Wade <em>Wang.</em></h1>
+<h2>Machine learning &amp; software engineering</h2>
+<p class="lead">I’m Haozheng Wang, an MEng student at the University of Ottawa. I train deep learning models, build computer vision tools and study how algorithms behave when the data changes.</p>
+<div class="actions"><a class="primary" href="#projects">Explore my work <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 2v15m-6-6 6 6 6-6"/></svg></a><a class="quiet" href="https://www.linkedin.com/in/wade-wang-/">LinkedIn <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
+</div>
+<img class="signature" src="assets/wade.svg" width="600" height="600" alt="">
+</section>
+<section class="wrap section" id="projects">
+<div class="section-title"><p class="kicker">01 &nbsp; / &nbsp; Portfolio</p><h2>Selected work</h2></div>
+<div id="filters" aria-label="Filter projects" role="group" hidden><button type="button" data-filter="All" aria-pressed="true">All work</button><button type="button" data-filter="ML" aria-pressed="false">AI &amp; ML</button><button type="button" data-filter="Vision" aria-pressed="false">Computer vision</button><button type="button" data-filter="Security" aria-pressed="false">Data &amp; security</button><button type="button" data-filter="Software" aria-pressed="false">Software</button></div><span id="status" class="sr" aria-live="polite"></span><div class="work-grid">
+<article class="project" data-cat="ML">
+<div class="visual art0"><img src="assets/benchmark.png" loading="lazy" alt="Accuracy and epoch time for three batch sizes"></div>
+<div class="project-body"><p class="kicker">Deep learning</p>
+<h3><a href="https://github.com/CalmXwang/mnist-framework-benchmark">JAX vs. PyTorch <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></h3><p>How much training time does a larger batch save? I ran six MNIST experiments and compared test accuracy with the time per epoch after warm-up.</p>
+<p class="tools">JAX · PyTorch · MNIST</p>
+<div class="links"><button type="button" class="more" hidden aria-label="View details for JAX vs. PyTorch">Project details <span aria-hidden="true">+</span></button>
+<a href="https://github.com/CalmXwang/mnist-framework-benchmark">GitHub <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></div>
+<template><h2>JAX vs. PyTorch</h2><div class="visual art0"><img src="assets/benchmark.png" loading="lazy" alt="Accuracy and epoch time for three batch sizes"></div><p>The best recorded GPU result was 97.69% test accuracy with PyTorch at batch size 64. Larger batches ran faster per epoch but made fewer updates. The notebook includes a separate CPU run and a five-seed study.</p>
+<div class="links"><a href="https://github.com/CalmXwang/mnist-framework-benchmark">Repository <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/CalmXwang/mnist-framework-benchmark/blob/main/benchmark.ipynb">Notebook <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></template>
+</article>
+<article class="project" data-cat="Vision Software">
+<div class="visual art1"><img src="assets/tracking.gif" loading="lazy" alt="Five trackers follow the same cyclist in a synchronized video"></div>
+<div class="project-body"><p class="kicker">Computer vision</p>
+<h3><a href="https://github.com/CalmXwang/human-motion-tracking">Human motion tracking <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></h3><p>I compared five tracking algorithms on eight annotated videos to see where each loses the subject as speed, scale and lighting change.</p>
+<p class="tools">Python · OpenCV · NumPy</p>
+<div class="links"><button type="button" class="more" hidden aria-label="View details for Human motion tracking">Project details <span aria-hidden="true">+</span></button>
+<a href="https://github.com/CalmXwang/human-motion-tracking">GitHub <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></div>
+<template><h2>Human motion tracking</h2><div class="visual art1"><img src="assets/tracking.gif" loading="lazy" alt="Five trackers follow the same cyclist in a synchronized video"></div><p>All five methods start with the same target box. The amber boxes show KLT, Mean Shift and template matching. The teal boxes show two trackers guided by a correlation filter. The demo and evaluation scripts include the eight clips.</p>
+<div class="links"><a href="https://github.com/CalmXwang/human-motion-tracking">Repository <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/CalmXwang/human-motion-tracking/blob/main/src/demo_all_trackers.py">Demo code <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></template>
+</article>
+<article class="project" data-cat="ML">
+<div class="visual art2"><img src="assets/policy.png" loading="lazy" alt="Episode returns for Q-learning and REINFORCE"></div>
+<div class="project-body"><p class="kicker">Reinforcement learning</p>
+<h3><a href="https://github.com/CalmXwang/gridworld-rl">Learning a path in GridWorld <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></h3><p>I built a Gymnasium environment and compared how a value-based agent and a policy gradient agent learn the same route across ten seeds.</p>
+<p class="tools">Gymnasium · NumPy · Python</p>
+<div class="links"><button type="button" class="more" hidden aria-label="View details for Learning a path in GridWorld">Project details <span aria-hidden="true">+</span></button>
+<a href="https://github.com/CalmXwang/gridworld-rl">GitHub <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></div>
+<template><h2>Learning a path in GridWorld</h2><div class="visual art2"><img src="assets/policy.png" loading="lazy" alt="Episode returns for Q-learning and REINFORCE"></div><p>Over the final 50 training episodes, Q-learning averaged 9.18 reward per episode and REINFORCE averaged 8.22. The notebook also explores learning rates and discount factors on this five-by-five grid.</p>
+<div class="links"><a href="https://github.com/CalmXwang/gridworld-rl">Repository <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/CalmXwang/gridworld-rl/blob/main/gridworld.ipynb">Notebook <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></template>
+</article>
+<article class="project" data-cat="Vision">
+<div class="visual art3"><img src="assets/inspection.png" loading="lazy" alt="Original image, segmented parts and fitted contours"></div>
+<div class="project-body"><p class="kicker">Computer vision</p>
+<h3><a href="https://github.com/CalmXwang/machine-vision-challenge">Part recognition &amp; pose <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></h3><p>I used reference markers to convert pixels to centimetres, then fitted geometric templates to identify parts and estimate their position and angle.</p>
+<p class="tools">MATLAB · Octave · Geometry</p>
+<div class="links"><button type="button" class="more" hidden aria-label="View details for Part recognition &amp; pose">Project details <span aria-hidden="true">+</span></button>
+<a href="https://github.com/CalmXwang/machine-vision-challenge">GitHub <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></div>
+<template><h2>Part recognition &amp; pose</h2><div class="visual art3"><img src="assets/inspection.png" loading="lazy" alt="Original image, segmented parts and fitted contours"></div><p>All 12 example scenes passed the count and class checks in GNU Octave. They contained 64 parts in total. The checks also compare the returned array with the exported descriptor file. They do not establish pose accuracy on new scenes.</p>
+<div class="links"><a href="https://github.com/CalmXwang/machine-vision-challenge">Repository <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/CalmXwang/machine-vision-challenge/blob/main/obj_inspect.m">Function <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></template>
+</article>
+<article class="project" data-cat="Security ML Software">
+<div class="visual art4"><img src="assets/stream.png" loading="lazy" alt="Window accuracy before and after a synthetic change"></div>
+<div class="project-body"><p class="kicker">Data engineering</p>
+<h3><a href="https://github.com/CalmXwang/dns-stream-classification">Learning from a changing stream <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></h3><p>I adapted a Kafka coursework experiment into an offline comparison of a fixed random forest and an incremental classifier.</p>
+<p class="tools">Python · scikit-learn · pandas</p>
+<div class="links"><button type="button" class="more" hidden aria-label="View details for Learning from a changing stream">Project details <span aria-hidden="true">+</span></button>
+<a href="https://github.com/CalmXwang/dns-stream-classification">GitHub <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></div>
+<template><h2>Learning from a changing stream</h2><div class="visual art4"><img src="assets/stream.png" loading="lazy" alt="Window accuracy before and after a synthetic change"></div><p>The synthetic replay evaluates each window before updating the model. When the decision rule changes, the online model updates using the latest labels. The demo runs without credentials or live traffic.</p>
+<div class="links"><a href="https://github.com/CalmXwang/dns-stream-classification">Repository <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/CalmXwang/dns-stream-classification/blob/main/replay.py">Replay script <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></template>
+</article>
+<article class="project" data-cat="Vision ML Software">
+<div class="visual art5"><img src="assets/hardhats.jpg" loading="lazy" alt="Model output on a construction video with people and hardhats"></div>
+<div class="project-body"><p class="kicker">Deep learning</p>
+<h3><a href="https://github.com/CalmXwang/Yolo-object-detection">Hardhat detection <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></h3><p>I trained a YOLOv8 model for construction footage and packaged the checkpoint with a video viewer so others can inspect its predictions.</p>
+<p class="tools">YOLOv8 · PyTorch · OpenCV</p>
+<div class="links"><button type="button" class="more" hidden aria-label="View details for Hardhat detection">Project details <span aria-hidden="true">+</span></button>
+<a href="https://github.com/CalmXwang/Yolo-object-detection">GitHub <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></div>
+<template><h2>Hardhat detection</h2><div class="visual art5"><img src="assets/hardhats.jpg" loading="lazy" alt="Model output on a construction video with people and hardhats"></div><p>The model supports ten classes. This preview shows person and hardhat predictions at a confidence threshold of 0.50. The viewer displays all classes at 0.25 on the CPU. The training data is separate.</p>
+<div class="links"><a href="https://github.com/CalmXwang/Yolo-object-detection">Repository <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/CalmXwang/Yolo-object-detection/blob/main/test.py">Viewer <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></template>
+</article>
+<article class="project" data-cat="Security">
+<div class="visual art6"><div class="map" aria-label="Technique to control mapping"><span>ATT&amp;CK</span><b>↗<br>→<br>↘</b><span>NIST<br><small>SP 800-53</small></span></div></div>
+<div class="project-body"><p class="kicker">Cybersecurity</p>
+<h3><a href="https://github.com/CalmXwang/cybersecurity-threat-mapping">Security control mapping <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></h3><p>I explored how to match MITRE ATT&amp;CK techniques with NIST controls using documented mappings, text similarity and classification.</p>
+<p class="tools">Python · NLP · BM25</p>
+<div class="links"><button type="button" class="more" hidden aria-label="View details for Security control mapping">Project details <span aria-hidden="true">+</span></button>
+<a href="https://github.com/CalmXwang/cybersecurity-threat-mapping">GitHub <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></div>
+<template><h2>Security control mapping</h2><div class="visual art6"><div class="map" aria-label="Technique to control mapping"><span>ATT&amp;CK</span><b>↗<br>→<br>↘</b><span>NIST<br><small>SP 800-53</small></span></div></div><p>The evaluation code holds out techniques to test how candidate controls rank when direct mappings are missing. The scripts provide a starting point for analyst review. Model artifacts and data are separate.</p>
+<div class="links"><a href="https://github.com/CalmXwang/cybersecurity-threat-mapping">Repository <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/CalmXwang/cybersecurity-threat-mapping/blob/main/Phase6-5_eval.py">Evaluation <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></template>
+</article>
+<article class="project" data-cat="Vision Software">
+<div class="visual art7"><img src="assets/camera.jpg" loading="lazy" alt="A rendered surface viewed through the third virtual camera"></div>
+<div class="project-body"><p class="kicker">3D vision</p>
+<h3><a href="https://github.com/CalmXwang/camera-depth-simulator">Camera geometry &amp; depth <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></h3><p>I projected four million synthetic points through virtual cameras to compare the distance along the camera axis with the range from its centre.</p>
+<p class="tools">MATLAB · Projection · Depth maps</p>
+<div class="links"><button type="button" class="more" hidden aria-label="View details for Camera geometry &amp; depth">Project details <span aria-hidden="true">+</span></button>
+<a href="https://github.com/CalmXwang/camera-depth-simulator">GitHub <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></div>
+<template><h2>Camera geometry &amp; depth</h2><div class="visual art7"><img src="assets/camera.jpg" loading="lazy" alt="A rendered surface viewed through the third virtual camera"></div><p>The renderer keeps the closest visible point at each pixel. Both maps covered 243,184 pixels in the sample run. The code checks that the radial range is at least as large as axial depth.</p>
+<div class="links"><a href="https://github.com/CalmXwang/camera-depth-simulator">Repository <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/CalmXwang/camera-depth-simulator/blob/main/render_depth.m">Renderer <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></template>
+</article>
+<article class="project" data-cat="ML">
+<div class="visual art8"><img src="assets/diode.png" loading="lazy" alt="Loss curve and fitted diode response"></div>
+<div class="project-body"><p class="kicker">Machine learning</p>
+<h3><a href="https://github.com/CalmXwang/machine-learning-lab">Machine learning lab <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></h3><p>I implemented backpropagation, softmax regression and K-means in small experiments that expose the individual training steps.</p>
+<p class="tools">NumPy · Keras · Python</p>
+<div class="links"><button type="button" class="more" hidden aria-label="View details for Machine learning lab">Project details <span aria-hidden="true">+</span></button>
+<a href="https://github.com/CalmXwang/machine-learning-lab">GitHub <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></div>
+<template><h2>Machine learning lab</h2><div class="visual art8"><img src="assets/diode.png" loading="lazy" alt="Loss curve and fitted diode response"></div><p>Four notebooks cover classification, clustering and regression, including a Keras comparison. The softmax model uses training-only standardization and correctly classified 95 of 100 held-out examples in one split.</p>
+<div class="links"><a href="https://github.com/CalmXwang/machine-learning-lab">Repository <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/CalmXwang/machine-learning-lab/blob/main/softmax.ipynb">Notebook <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></template>
+</article>
+<article class="project" data-cat="Software">
+<div class="visual art9"><div class="map system"><span>Android<br>Vue.js</span><b>⇄</b><span>API</span><b>⇄</b><span>MySQL</span></div></div>
+<div class="project-body"><p class="kicker">Software engineering</p>
+<h3><a href="https://github.com/CalmXwang/RestaurantRatingSystem">Restaurant rating system <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></h3><p>A system design project connecting an Android review app to a web dashboard through a Spring Boot API.</p>
+<p class="tools">Java · Vue · MySQL</p>
+<div class="links"><button type="button" class="more" hidden aria-label="View details for Restaurant rating system">Project details <span aria-hidden="true">+</span></button>
+<a href="https://github.com/CalmXwang/RestaurantRatingSystem">GitHub <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></div>
+<template><h2>Restaurant rating system</h2><div class="visual art9"><div class="map system"><span>Android<br>Vue.js</span><b>⇄</b><span>API</span><b>⇄</b><span>MySQL</span></div></div><p>The repository documents the mobile experience, role management and moderation workflow with a design report and interface screenshots. It contains documentation only.</p>
+<div class="links"><a href="https://github.com/CalmXwang/RestaurantRatingSystem">Repository <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/CalmXwang/RestaurantRatingSystem/blob/main/RRS.tex">Design report <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></template>
+</article></div></section>
+<section class="wrap section" id="background">
+<div class="section-title"><p class="kicker">02 &nbsp; / &nbsp; Background</p><h2>Education &amp; skills</h2></div>
+<div class="background"><div id="education"><h3>University of Ottawa</h3><p>Master of Engineering, Electrical and Computer Engineering<br>In progress · Ottawa, Ontario</p>
+<h3>Kwantlen Polytechnic University</h3><p>Bachelor of Information Technology<br>British Columbia, Canada</p></div>
+<div id="skills"><h3>AI &amp; deep learning</h3><p>Python, PyTorch, JAX, Keras, scikit-learn</p><h3>Vision &amp; data</h3><p>OpenCV, MATLAB, NumPy, pandas, SQL</p><h3>Software &amp; security</h3><p>Java, C++, Git, Linux, MITRE ATT&amp;CK</p></div></div>
+</section>
+<section id="contact"><div class="wrap"><p class="kicker">03 &nbsp; / &nbsp; Contact</p><h2>Get in <em>touch.</em></h2>
+<p>I’m interested in opportunities in applied AI, machine learning and software development.</p>
+<div class="actions"><a href="mailto:hwang137@uottawa.ca" class="primary"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg> hwang137@uottawa.ca</a><a class="quiet" href="https://www.linkedin.com/in/wade-wang-/">LinkedIn <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="quiet" href="https://github.com/CalmXwang">GitHub <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
+</div></section>
+</main><footer class="wrap"><span>© 2026 Haozheng (Wade) Wang</span><a href="#top">Back to top ↑</a></footer>
+<dialog id="detail" aria-labelledby="detail-title"><button id="close" aria-label="Close project details">×</button><div id="content"></div></dialog>
+</body></html>
